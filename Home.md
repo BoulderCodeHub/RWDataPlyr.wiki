@@ -1,4 +1,4 @@
-Welcome to the RWDataPlot wiki!
+Welcome to the RWDataPlyr wiki!
 
 ## For Developers
 
