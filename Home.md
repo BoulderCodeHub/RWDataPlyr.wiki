@@ -4,9 +4,8 @@ Welcome to the RWDataPlyr wiki!
 
 For reference, the following table lists which file contains some of the common functions.
 
-Function | Parent Code (where definition is made)
+Function | File
 --- | ---
-changeDataFile | modifyDataTable.R
 createSlotAggList | createSlotAggList.R					
 flowWeightedAvgAnnConc | aggregations.R
 getAndProcessAllSlots | getDataFromRdf.R
@@ -15,8 +14,6 @@ getMaxAnnValue | aggregations.R
 getMinAnnValue | aggregations.R
 getSlots | getDataFromRdf.R
 listSlots | rdf_helperFunctions.R
-myBoxStatsMinMax | plot_helperFunctions.R
-myBoxStats1090 | plot_helperFunctions.R
 processSlots | getDataFromRdf.R
 read_next_line_and_rewind | read.rdf.R
 read.rdf | read.rdf.R
